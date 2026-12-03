@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Gallery Image Scraper</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <h1>Gallery Image Scraper</h1>
+
+  <div class="row">
+    <button id="scanBtn">Scan this page</button>
+    <button id="downloadBtn" disabled>Download all</button>
+    <button id="cancelBtn" disabled>Cancel</button>
+  </div>
+
+  <div id="scanSummary" class="summary"></div>
+
+  <div id="progressWrap" class="hidden">
+    <div class="bar"><div id="progressBar"></div></div>
+    <div id="progressText"></div>
+  </div>
+
+  <div id="log" class="log"></div>
+
+  <div class="footer">
+    <a id="optionsLink" href="#">Site-specific settings</a>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

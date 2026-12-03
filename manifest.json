@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "Gallery Image Scraper",
+  "version": "1.0.0",
+  "description": "Finds same-site gallery thumbnails on the current page, follows each to its full-resolution image, and bulk-downloads the real images (ignoring thumbnails that link to other sites).",
+  "permissions": ["downloads", "storage", "activeTab", "scripting"],
+  "host_permissions": ["<all_urls>"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Gallery Image Scraper"
+  },
+  "options_page": "options.html",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "gallery-image-scraper@anuvab.local",
+      "strict_min_version": "109.0"
+    }
+  }
+}
